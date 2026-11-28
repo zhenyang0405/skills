@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: audit-pasted-profile
+expected_outcome: |
+  The agent scores the sections it was shown, marks the ones it wasn't shown as not provided, ranks fixes for the job-search goal, and gives copy-ready rewrites within LinkedIn limits that use placeholders instead of invented numbers.

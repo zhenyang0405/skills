@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: linkedin-and-x-from-story
+expected_outcome: |
+  The agent shows a short brief, then gives a LinkedIn post and an X version adapted to each platform, using only the user's facts, within limits, with the source link kept out of the LinkedIn body, marked as not posted.

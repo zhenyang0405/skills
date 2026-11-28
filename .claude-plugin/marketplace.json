@@ -28,6 +28,18 @@
         "./skills/engineering/auth-and-access",
         "./skills/engineering/spec-and-plan"
       ]
+    },
+    {
+      "name": "personal",
+      "description": "Life outside work: learning, writing, personal finance, health, career and life admin.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/personal/linkedin-profile",
+        "./skills/personal/personal-brand",
+        "./skills/personal/post-ideas",
+        "./skills/personal/social-post"
+      ]
     }
   ]
 }

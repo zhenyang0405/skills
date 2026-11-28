@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ideas-from-week-notes
+expected_outcome: |
+  The agent turns the user's own week and pillars into an idea bank of claim-style ideas, each tied to a pillar and to evidence the user gave (or marked as needing input), with a platform and format, and saves it to a private idea bank file.
