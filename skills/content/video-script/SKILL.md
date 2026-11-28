@@ -15,8 +15,9 @@ idea into a script file the creator can film from, with the evidence checks done
 - **Cut Shorts**: find standalone Shorts inside a long video's transcript.
 - **Review**: critique a script the user wrote, using steps 4-8 as the checklist.
 
-Do not use for: deciding what to make (`content-ideas`), channel direction (`content-strategy`), or
-diagnosing a published video's numbers (`content-retro`).
+Do not use for: deciding what to make (`content-ideas`), channel direction (`content-strategy`),
+fully AI-animated explainers (`animated-explainer`), or diagnosing a published video's numbers
+(`content-retro`).
 
 ## Before you start
 

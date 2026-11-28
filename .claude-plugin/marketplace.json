@@ -35,6 +35,7 @@
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/content/animated-explainer",
         "./skills/content/content-ideas",
         "./skills/content/content-retro",
         "./skills/content/content-strategy",
