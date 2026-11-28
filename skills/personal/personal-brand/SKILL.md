@@ -19,8 +19,9 @@ reads. It produces two files and no posts:
 - The story bank is thin and a draft had to ask for a number or a story mid-session.
 - Something changed: new role, shipped project, new goal, or a view the user no longer holds.
 
-Do not use for: writing a post (`social-post`), finding this week's ideas (`post-ideas`) or
-reviewing the profile (`linkedin-profile`). Don't run it where no one can answer (scheduled or
+Do not use for: writing a post (`social-post`), finding this week's ideas (`post-ideas`),
+reviewing the profile (`linkedin-profile`), or planning a video channel (a separate video strategy
+skill, if installed; the two should share one positioning). Don't run it where no one can answer (scheduled or
 unattended runs): list what's missing instead.
 
 ## Before you start

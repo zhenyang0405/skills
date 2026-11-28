@@ -1,6 +1,6 @@
 ---
 name: post-ideas
-description: Find post ideas for LinkedIn and X that are relevant to the user and backed by their own experience, keep them in an idea bank, and plan the week's posts. Mines the user's recent work, story bank, questions people ask them and dated AI news from primary sources, and gives each idea a thesis, pillar, evidence, format and platform. Use when the user says "what should I post", "I have nothing to post", "give me post ideas", "plan my posts for the week", "content ideas about AI", "what's happening in AI that I could write about", or on a weekly content run.
+description: Find post ideas for LinkedIn and X that are relevant to the user and backed by their own experience, keep them in an idea bank, and plan the week's posts. Mines the user's recent work, story bank, questions people ask them and dated AI news from primary sources, and gives each idea a thesis, pillar, evidence, format and platform. Use when the user says "what should I post on LinkedIn/X", "I have nothing to post", "give me post ideas", "plan my LinkedIn posts for the week", "tweet ideas about AI", "what's happening in AI that I could write about", or on a weekly LinkedIn/X content run. For video ideas (YouTube, Shorts, TikTok, Reels) use the video ideas skill instead, if installed.
 ---
 
 # Post ideas
@@ -14,7 +14,8 @@ saw, measured or believe. Output: an updated idea bank and, if asked, a week pla
 - The user asks for ideas, a content plan, or "what to post this week".
 - A weekly scheduled run (then skip the check-in questions and mark ideas needing input).
 
-Do not use for: writing the post (`social-post`), the brand foundation (`personal-brand`).
+Do not use for: writing the post (`social-post`), the brand foundation (`personal-brand`), or video
+ideas (a separate video skill, if installed). Text posts only.
 
 ## Before you start
 
