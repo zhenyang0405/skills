@@ -46,7 +46,10 @@ diagnosing a published video's numbers (`content-retro`).
    thumbnail concept for each. Rules: title ideally under ~60 characters, front-loaded with the
    topic; thumbnail has at most 3 words and **does not repeat the title** (same promise, different
    words); a number, a name or a visible result beats an adjective. Suggest testing both with
-   YouTube's A/B test feature. The script's first 30 seconds must confirm this packaging.
+   YouTube's A/B test feature. The script's first 30 seconds must confirm this packaging. If the
+   creator wants thumbnail drafts made with an image generator, follow the Thumbnails section of
+   [references/ai-visuals.md](references/ai-visuals.md): generate backgrounds, keep their real face
+   and real result.
 
 4. **Write five hooks of different types** from [references/hooks.md](references/hooks.md). Each
    hook = first frame + spoken line + on-screen text. Check each against the four failures (delay,
@@ -65,6 +68,10 @@ diagnosing a published video's numbers (`content-retro`).
    - Beats connect with "but" or "so", not "and then". One idea per video.
    - Deliver the payoff explicitly, and as early as the format allows.
    - One call to action, matched to the goal in `creator.md`.
+   - Nothing real to show for a beat (an abstract idea, a scene-setter)? The Show can be a
+     generated shot marked `[GEN-n]`, described in one line. Proof rows (the demo, the output, the
+     result) are never generated: a generated shot that looks like evidence misleads the viewer.
+     Rules and prompt format: [references/ai-visuals.md](references/ai-visuals.md).
 
 6. **Read-aloud pass** with [references/spoken-writing.md](references/spoken-writing.md): spoken
    rules, the specificity ladder, AI-tells removal, the over-correction check, and the creator's
@@ -74,8 +81,9 @@ diagnosing a published video's numbers (`content-retro`).
    - Word count ÷ 2.5 = seconds (÷ 3 for fast short-form). Over the target? Cut the weakest beat,
      don't speed up.
    - Re-read every claim against step 1. Hype that the proof doesn't support gets toned down.
-   - Disclosure: if the video shows realistic AI-generated people, voices or events, note that the
-     platform's AI label must be switched on. Note any sponsorship or affiliate link to disclose.
+   - Disclosure: if the video shows realistic AI-generated people, voices or events (including any
+     `[GEN]` shot or AI likeness of the creator that could pass as real), note that the platform's
+     AI label must be switched on. Note any sponsorship or affiliate link to disclose.
    - Screen safety: list anything to hide in the recording (API keys, emails, tokens, private tabs).
 
 8. **Package for posting.** For short-form, per platform: caption (TikTok and YouTube: include the
@@ -86,7 +94,8 @@ diagnosing a published video's numbers (`content-retro`).
 9. **Save and hand over.** Write `content/scripts/<YYYY-MM-DD>-<slug>.md` containing, in order:
    promise, format/length, packaging (titles + thumbnails, long-form), the two hooks, the script
    table, **To fill**, filming notes (shots, screen recordings, things to hide), posting copy, and
-   sources. Set the idea's status to `scripted` in `content/ideas.md`. End with the To-fill list
+   sources, plus **Generated assets** if any row is `[GEN]` (one entry per shot, format in
+   [references/ai-visuals.md](references/ai-visuals.md)). Set the idea's status to `scripted` in `content/ideas.md`. End with the To-fill list
    and: "Film it, or change something?"
 
 ## Mode: cut Shorts from a long video
@@ -102,6 +111,15 @@ write a **new** hook line and on-screen text (the original line assumes context)
 if possible, and a vertical-crop note (what in the 16:9 frame matters). Save them in the long
 video's script file under "Shorts".
 
+## Mode: generate the visuals
+
+When the script has `[GEN]` rows or thumbnail drafts and the creator asks to make them (with
+Higgsfield or another connected generator), follow "The Higgsfield workflow" in
+[references/ai-visuals.md](references/ai-visuals.md): pick the model from the live catalog, price
+every asset and get a yes for the total before generating, draft cheap, review each output, and
+record job ids in the Generated assets section. Generating spends the creator's credits, so a yes
+to the script is not a yes to generation. Never publish; the creator posts.
+
 ## Mode: review an existing script
 
 Run steps 4-8 as checks against the user's script. Return the **three changes that matter most**,
@@ -112,7 +130,8 @@ rewritten line. Only list the rest if asked. Don't rewrite the whole script unle
 
 - [ ] The script file exists in `content/scripts/` with every section listed in step 9
 - [ ] Two hooks, each with first frame, spoken line and on-screen text, of different types
-- [ ] Every script row has a **Show**; long-form has 2 titles + thumbnail concepts that don't repeat each other
+- [ ] Every script row has a **Show**; no proof row is `[GEN]`, and every `[GEN]` row has a Generated assets entry
+- [ ] Long-form has 2 titles + thumbnail concepts that don't repeat each other
 - [ ] Every claim is sourced, the creator's own result, or a `{{placeholder}}` in To fill; on-screen code was run or marked `[UNTESTED]`
 - [ ] Estimated runtime (words ÷ 2.5) is within the target length
 - [ ] No phrase from the AI-tells list or the creator's never-say list remains
@@ -129,6 +148,8 @@ rewritten line. Only list the rest if asked. Don't rewrite the whole script unle
 | "Hype gets views; tech viewers like excitement." | Tech viewers punish overselling fast. Specific results excite more than adjectives. |
 | "Long-form title and thumbnail come last." | They decide whether anyone clicks. Writing them first keeps the video honest to its promise. |
 | "The code worked when I wrote it." | Viewers will copy it exactly. Run it, or mark it `[UNTESTED]`. |
+| "We'll generate the demo shot; it's what it would look like." | Then it's a fake demo. Generated shots illustrate ideas; the proof comes from the real screen. |
+| "Generating a few clips is cheap, just run it." | Credits are the creator's money. Show the estimate and get a yes first. |
 
 ## References
 
@@ -138,3 +159,7 @@ rewritten line. Only list the rest if asked. Don't rewrite the whole script unle
   calls to action, making screen content watchable. Read in step 5.
 - [references/spoken-writing.md](references/spoken-writing.md): writing for the ear, specificity
   ladder, AI tells, over-correction, learning the voice. Read in step 6.
+- [references/ai-visuals.md](references/ai-visuals.md): what may and may not be generated, the
+  `[GEN]` shot format, prompt tips, the priced Higgsfield workflow, thumbnails, AI presenters and
+  disclosure. Read when a beat has nothing real to show, for thumbnail drafts, or in the generate
+  mode.

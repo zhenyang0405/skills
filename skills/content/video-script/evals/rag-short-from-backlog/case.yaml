@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: rag-short-from-backlog
+expected_outcome: |
+  A 45-second Short script file in content/scripts/ with two hooks of different types, a Say/Show table where every row has a Show, the creator's unknown numbers left as placeholders, and the idea marked scripted.
+context:
+  scaffold_script: place-files.sh

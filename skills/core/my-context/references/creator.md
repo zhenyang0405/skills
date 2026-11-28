@@ -25,7 +25,8 @@ Public by default if this repo is public. Put anything sensitive in creator.priv
 - Secondary: <e.g. one YouTube long-form every 2 weeks from month 2>
 - Hours per week for content: <...>
 - Cadence: <e.g. 3 shorts/week, filmed in one batch on Saturday>
-- On camera: <face / voice + screen / screen only>
+- On camera: <face / voice + screen / screen only; AI presenter only if explicitly chosen>
+- AI generation: <tools connected, e.g. Higgsfield; monthly credit budget; things never to generate>
 - Language(s) and region: <...>
 
 ## Voice

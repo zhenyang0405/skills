@@ -6,10 +6,10 @@ Making content as a tech/AI creator, starting from zero: choosing a specific ang
 
 | Skill | Status | What it does |
 |---|---|---|
-| [content-strategy](content-strategy/SKILL.md) | ✅ | Angle, viewer, three pillars, platforms and cadence, voice, first 30-day plan; saves the creator profile. Includes a beginner's platform primer |
-| [content-ideas](content-ideas/SKILL.md) | ✅ | Ideas from your own work, audience questions, niche outliers and verified AI news; gated, scored and saved to a backlog |
-| [video-script](video-script/SKILL.md) | ✅ | Hooks, a say/show script table, title and thumbnail, captions and on-screen text; also cuts Shorts from a long video and reviews scripts |
-| [content-retro](content-retro/SKILL.md) | ✅ | Reads real analytics against your own median, finds the one biggest leak, sets one test, logs the lesson |
+| [content-strategy](content-strategy/SKILL.md) | 🧪 in testing (dry run done, benchmark next) | Angle, viewer, three pillars, platforms and cadence, voice, first 30-day plan; saves the creator profile. Includes a beginner's platform primer |
+| [content-ideas](content-ideas/SKILL.md) | 🧪 in testing (dry run done, benchmark next) | Ideas from your own work, audience questions, niche outliers and verified AI news; gated, scored and saved to a backlog |
+| [video-script](video-script/SKILL.md) | 🧪 in testing (dry run done, benchmark next) | Hooks, a say/show script table, title and thumbnail, captions and on-screen text; also cuts Shorts from a long video, reviews scripts, and plans and generates B-roll and thumbnail drafts with Higgsfield (priced, approved, never as proof) |
+| [content-retro](content-retro/SKILL.md) | 🧪 in testing (dry run done, benchmark next) | Reads real analytics against your own median, finds the one biggest leak, sets one test, logs the lesson |
 
 ## How they connect
 
@@ -30,6 +30,6 @@ None of these skills publish anything. They write drafts; you post.
 ## Planned
 
 - `repurpose-post`: turn a video into a LinkedIn/X post or carousel, if text platforms become part of the plan
-- `thumbnail-brief`: a fuller thumbnail process with image generation, if packaging becomes the bottleneck
+- `thumbnail-brief`: a fuller thumbnail process, if packaging becomes the bottleneck (thumbnail drafts with image generation are already in `video-script`)
 
 See the [research](../../research/2026-11-content-creation-skills.md) for what exists in the market and what each skill learned from.

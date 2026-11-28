@@ -1,6 +1,6 @@
 # Where tech/AI video ideas come from
 
-Read this in step 3 of `content-ideas`. Four wells, in the order they pay off for a beginner. Use
+Read this in step 1 of `content-ideas`. Four wells, in the order they pay off for a beginner. Use
 whatever tools you have (web search, a browser, `yt-dlp`, the GitHub or Hugging Face connectors).
 Without browsing, ask the user to paste what they see. Never invent a source.
 

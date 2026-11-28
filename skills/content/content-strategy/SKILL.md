@@ -39,7 +39,10 @@ Do not use for: generating specific video ideas (`content-ideas`), writing a scr
      a story (career switch, a hard bug). Remind them employer-confidential work is off limits.
    - **Who do you want watching?** Push to one specific person
      (see [references/tech-ai-angles.md](references/tech-ai-angles.md), "Narrow the viewer").
-   - **Face, voice, or screen only?** Comfort decides what lasts.
+   - **Face, voice, or screen only?** Comfort decides what lasts. If they ask about an AI presenter
+     or AI twin, see "Face, voice, or screen only?" in the angles reference before agreeing.
+   - **AI generation tools** they have (e.g. Higgsfield) and a monthly credit budget, if any. Record
+     it; generated visuals are an optional extra, never the substance.
    - **Hours per week**, honestly, and which day they could batch-film.
    - **Language and region** they'll post in.
    - Checkpoint: you can fill every line of the Positioning section of `creator.md`.

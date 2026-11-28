@@ -31,12 +31,23 @@ niche (`content-strategy`, which can take this skill's monthly findings as input
 
 ## Steps
 
-1. **Record the numbers.** For each video, log in `content/log.md` (create it if missing) the date,
-   platform, format, length, idea title, hook type used, and the key metrics for its platform. Say
-   which numbers were missing.
+1. **Record the numbers.** For each video, log in `content/log.md` (create it if missing) one entry
+   per platform in this format, so medians can be computed the same way every time:
+
+   ```markdown
+   ## <YYYY-MM-DD> · <idea title> · <platform> · <Short / long-form> · <length>
+   - Pillar: <name> · Hook type: <type> · Visuals: <own screen / face / includes [GEN] shots>
+   - Read at: <days since posting>
+   - Numbers: <the key metrics for this platform from the metrics reference; "missing" for any not given>
+   - Multiple vs median: <metric: n× (median of N earlier)>
+   - Diagnosis: · Test: · Earlier test result:
+   ```
+
+   Say which numbers were missing. Cross-posted Shorts get one entry per platform, never merged.
 
 2. **Compare to the creator's own median.** Per platform and format, compute the median of earlier
-   videos and express this one as a multiple. State the sample size. Under 5 earlier videos on that
+   videos for each key metric (the rung metrics: e.g. CTR, swipe-away or viewed rate, average
+   percentage viewed, shares per 1,000 views) and express this one as a multiple of each. State the sample size. Under 5 earlier videos on that
    platform: say plainly that it's too early for conclusions, then still do step 3 for the craft
    lessons.
 

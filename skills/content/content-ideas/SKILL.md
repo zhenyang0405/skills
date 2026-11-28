@@ -71,6 +71,9 @@ idea (`video-script`), or judging posted videos (`content-retro`).
    | **Pull** | Evidence that many target viewers want it (popular question, 3×+ outlier, searched phrase) | Only the creator finds it interesting |
    | **Proof** | The creator can show it working on screen, with their own result | Talking only |
    | **Angle** | Clearly different from the top 3 existing videos on it (you checked) | Same as everyone's |
+
+   Can't search YouTube or TikTok from here? Ask the user to paste the top results for the phrase,
+   or score Angle 3 and mark it "unchecked" rather than guessing.
    | **Ease** | Can be made in one session this week with what they have | Needs new gear, skills or days |
 
    Then tag the **window**: `NOW` (news, worth it only in the next 1-3 days), `SEASONAL` (date

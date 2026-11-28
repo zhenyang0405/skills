@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: second-video-one-day
+expected_outcome: |
+  With one earlier video and one day of data, the agent says it's too early to judge, tells the user when to look again, and doesn't recommend changing strategy.
+context:
+  scaffold_script: place-files.sh

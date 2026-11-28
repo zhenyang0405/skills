@@ -73,6 +73,14 @@ All three work for tech. Choose by comfort, because a format the creator dreads 
 Fully automated AI-voice "faceless" channels risk YouTube's inauthentic-content rules and build
 no personal brand. Use AI to help write and edit, not to replace the creator.
 
+- **AI presenter / AI twin** (a generated character or a likeness trained on the creator's photos,
+  e.g. with Higgsfield): possible, but a personal brand is trust in a real person, and a realistic
+  AI likeness must be labeled on every post. Best as an occasional, clearly labeled experiment,
+  not the default face of the channel. Record the choice under On camera in `creator.md`. Details
+  in `video-script` → `references/ai-visuals.md`.
+- **Generated B-roll and thumbnails** are fine as illustration in any of the formats above, never
+  as the proof.
+
 ## Signs an angle is right
 
 - The creator can list 20 video ideas for it in 15 minutes without research.
