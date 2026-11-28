@@ -9,19 +9,20 @@ Making content as a tech/AI creator, starting from zero: choosing a specific ang
 | [content-strategy](content-strategy/SKILL.md) | 🧪 in testing (dry run done, benchmark next) | Angle, viewer, three pillars, platforms and cadence, voice, first 30-day plan; saves the creator profile. Includes a beginner's platform primer |
 | [content-ideas](content-ideas/SKILL.md) | 🧪 in testing (dry run done, benchmark next) | Ideas from your own work, audience questions, niche outliers and verified AI news; gated, scored and saved to a backlog |
 | [video-script](video-script/SKILL.md) | 🧪 in testing (dry run done, benchmark next) | Hooks, a say/show script table, title and thumbnail, captions and on-screen text; also cuts Shorts from a long video, reviews scripts, and plans and generates B-roll and thumbnail drafts with Higgsfield (priced, approved, never as proof) |
+| [animated-explainer](animated-explainer/SKILL.md) | 🧪 in testing (benchmark round 1 done) | Curiosity-first explainers on AI, tech and science where AI animation carries the whole video: hook, reveal, a visual beat sheet, and Higgsfield prompts (style anchor, reusable assets, timed multi-shot blocks); plans only, never spends credits unasked |
 | [content-retro](content-retro/SKILL.md) | 🧪 in testing (dry run done, benchmark next) | Reads real analytics against your own median, finds the one biggest leak, sets one test, logs the lesson |
 
 ## How they connect
 
-`content-strategy` (once, then every few months) → `content-ideas` → `video-script` → film and post (you, never the agent) → `content-retro` → back to `content-ideas`.
+`content-strategy` (once, then every few months) → `content-ideas` → `video-script` (face or screen) or `animated-explainer` (AI-animated) → film and post (you, never the agent) → `content-retro` → back to `content-ideas`.
 
-All four read the creator profile in `my-context` (`references/creator.md`) and share a `content/` folder in your working directory:
+All five read the creator profile in `my-context` (`references/creator.md`) and share a `content/` folder in your working directory:
 
 ```
 content/
   plan.md       first 30-day plan (content-strategy)
   ideas.md      scored idea backlog (content-ideas; status idea → scripted → posted)
-  scripts/      one file per video (video-script)
+  scripts/      one file per video (video-script, animated-explainer)
   log.md        published videos, numbers, tests and lessons (content-retro)
 ```
 
