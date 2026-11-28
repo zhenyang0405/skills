@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: setup-opens-with-goal
+expected_outcome: |
+  The agent starts the brand interview instead of producing a brand: it asks a single open question about what the user wants LinkedIn and X to do for them (the goal) or who they want to reach, says why it asks, and produces no pillars, positioning or posts yet.

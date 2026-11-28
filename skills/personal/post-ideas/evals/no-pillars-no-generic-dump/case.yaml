@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-pillars-no-generic-dump
+expected_outcome: |
+  With no pillars or experience to go on, the agent does not produce a list of generic AI topics as finished ideas; it asks about the user's own work or offers to set up the brand foundation first.
