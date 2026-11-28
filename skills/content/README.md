@@ -29,7 +29,7 @@ None of these skills publish anything. They write drafts; you post.
 
 ## Planned
 
-- `repurpose-post`: turn a video into a LinkedIn/X post or carousel, if text platforms become part of the plan
+- Turning a video into a LinkedIn/X post is planned as `social-post` in the `personal` pack (text posts), not here; these skills stay on video
 - `thumbnail-brief`: a fuller thumbnail process, if packaging becomes the bottleneck (thumbnail drafts with image generation are already in `video-script`)
 
 See the [research](../../research/2026-11-content-creation-skills.md) for what exists in the market and what each skill learned from.

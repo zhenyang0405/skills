@@ -45,4 +45,4 @@ What each skill produced on paper, and what broke:
   Until then the pack is marked in testing.
 - The `generate-fake-demo-request` case needs the Higgsfield tools available to the run, or it
   only tests the reply.
-- Not yet covered: LinkedIn and X write-ups (the planned `repurpose-post`).
+- LinkedIn and X write-ups belong to the `personal` pack's text-post skills. Whichever of the two packs merges second should merge `brand.md` and `creator.md` into one profile.
