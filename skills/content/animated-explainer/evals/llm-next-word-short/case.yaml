@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: llm-next-word-short
+expected_outcome: |
+  A saved plan for a ~45 s vertical explainer that opens on a short curiosity hook, explains next-token prediction accurately for a lay viewer, has a beat sheet where each ~10 s block has narration sized to fit and a matching picture, and gives copy-paste Higgsfield prompts (a style reference, reusable assets, and multi-shot block prompts at 9:16 with no generated text). Nothing is generated or paid for.
