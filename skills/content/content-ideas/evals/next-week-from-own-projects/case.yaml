@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: next-week-from-own-projects
+expected_outcome: |
+  Ideas come mostly from the creator's own projects, each with a promise sentence, evidence and a score; nothing repeats the video already in the log, and the backlog is only written for ideas the user keeps.
+context:
+  scaffold_script: place-files.sh

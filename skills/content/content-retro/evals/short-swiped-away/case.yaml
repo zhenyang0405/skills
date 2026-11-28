@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: short-swiped-away
+expected_outcome: |
+  The agent compares the new Short to the creator's own six earlier Shorts, identifies the hook (viewed vs swiped away) as the one broken rung while retention is normal, and proposes exactly one test.
+context:
+  scaffold_script: place-files.sh
